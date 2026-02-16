@@ -1,0 +1,81 @@
+/* NEW CONTAINER */
+.notesContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  padding: 40px;
+}
+
+/* CARD */
+.noteCardNew {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: 0.2s;
+  border-top: 5px solid #2563eb;
+}
+
+.noteCardNew:hover {
+  transform: translateY(-4px);
+}
+
+/* HEADER */
+.noteHeader {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+/* ICON */
+.fileIconNew {
+  font-size: 32px;
+  color: #2563eb;
+}
+
+/* TITLE */
+.noteTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* PREVIEW */
+.notePreview {
+  font-size: 13px;
+  color: #555;
+  margin-top: 4px;
+}
+
+/* ACTION BUTTONS */
+.noteActions {
+  margin-top: 18px;
+  display: flex;
+  gap: 10px;
+}
+
+.viewBtn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.downloadBtn {
+  background: #22c55e;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.noteContent {
+  font-size: 14px;
+  color: #555;
+  margin-top: 6px;
+  max-height: 40px;
+  overflow: hidden;
+}
+
+

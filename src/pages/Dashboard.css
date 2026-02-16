@@ -1,0 +1,141 @@
+.dashPage {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #eef4ff, #f9fbff);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+  background: white;
+  padding: 26px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 800;
+  color: #2563eb;
+}
+
+.menu span {
+  margin: 0 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu span:hover {
+  color: #2563eb;
+}
+
+/* USER */
+.userSection {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logoutBtn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* SEARCH */
+.searchBox {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.searchBox input {
+  width: 500px;
+  padding: 16px;
+  border-radius: 14px;
+  border: none;
+  box-shadow: 0 8px 25px rgba(37,99,235,0.1);
+}
+
+/* FORM */
+.noteForm {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.noteForm input,
+.noteForm textarea {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.noteForm button {
+  background: #2563eb;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.noteForm button:hover {
+  transform: scale(1.03);
+}
+
+/* GRID */
+.notesGrid {
+  max-width: 1100px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.noteCard {
+  background: white;
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: 0.25s;
+}
+
+.noteCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 45px rgba(37,99,235,0.15);
+}
+
+.cardActions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.deleteBtn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+.downloadBtn {
+  background: #22c55e;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+}

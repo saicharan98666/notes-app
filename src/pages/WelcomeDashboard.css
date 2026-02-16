@@ -1,0 +1,112 @@
+/* PAGE */
+.page {
+  min-height: 100vh;
+  background: #f4f6fb;
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* NAVBAR */
+.navbar {
+  background: white;
+  padding: 26px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 42px;   /* 🔥 BIGGER */
+  font-weight: 900;
+  color: #2563eb;
+}
+
+.menu span {
+  margin: 0 22px;
+  cursor: pointer;
+  font-size: 18px;   /* 🔥 bigger */
+}
+
+.active {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+/* USER */
+.userSection {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logoutBtn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+}
+
+/* 🔵 HERO — BIG TEXT */
+.hero {
+  background: linear-gradient(to right, #1e40af, #2563eb);
+  color: white;
+  padding: 90px 60px;
+}
+
+.hero h2 {
+  font-size: 40px;   /* 🔥 BIG */
+  font-weight: 800;
+}
+
+.hero p {
+  font-size: 20px;
+  margin-top: 12px;
+}
+
+/* ⭐ FULL SCREEN WHITE SECTION */
+.features {
+  background: white;
+  flex: 1;   /* 🔥 fills remaining screen */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+/* CARDS */
+.card {
+  background: #f9fafb;
+  padding: 40px;
+  border-radius: 18px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: 0.25s;
+  font-size: 20px;   /* 🔥 bigger text */
+}
+
+.card p {
+  margin-top: 12px;
+  font-size: 16px;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+/* 👤 AVATAR */
+.avatarWrapper {
+  cursor: pointer;
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #2563eb;
+}
+
+    
